@@ -1,3 +1,67 @@
-Welcome to the wiki for Group [numb i forgot]. 
+# Diet Tracking and Healthy Eating System
 
+## Overview
 
+This project is a web-based diet tracking system designed to help users monitor their daily food intake, understand their nutritional habits, and make informed decisions about their diet.
+
+The system allows users to log meals, track calorie and macronutrient intake, set personal dietary targets, and receive feedback on their daily consumption.
+
+The primary goal of the system is to provide a simple and accessible way for users to track and improve their eating habits.
+
+---
+
+## Target Users
+
+The system is designed for a range of users with different needs:
+
+- **Johnny (Gym-focused student)** – requires accurate tracking of calories and macronutrients for fitness goals such as bulking or cutting  
+- **Michelle (Busy professional)** – needs a simple and fast way to understand her diet and receive guidance without spending much time  
+- **Reginald (Senior user)** – benefits from a clear, readable, and easy-to-use interface  
+
+A secondary persona (Sasha) was considered during early design stages to represent users with dietary restrictions, but related features were not included in the final implementation.
+
+---
+
+## Core Features
+
+The implemented system focuses on core diet tracking functionality:
+
+- Add and log meals with calorie and macronutrient information  
+- View a daily summary of food intake  
+- Track progress against user-defined nutritional targets  
+- Receive simple feedback based on daily intake (e.g. over/under target)  
+
+---
+
+## Scope and Design Decisions
+
+Due to the project timeframe, the system prioritises a complete and functional core feature set over additional complexity.
+
+Features such as recipe browsing and allergen filtering were explored during the design phase but were not included in the final implementation. This allowed the team to focus on delivering a stable and usable system that meets the primary objectives of the brief.
+
+---
+
+## System Structure
+
+The system is implemented as a web application with:
+
+- A backend responsible for handling data storage and processing  
+- A frontend responsible for displaying information and allowing user interaction  
+
+The design follows a mobile-first approach conceptually, with a simplified layout used in implementation to ensure reliability and ease of development.
+
+---
+
+## Project Approach
+
+The development of this system followed a user-centred design process:
+
+1. Identification of user needs through personas  
+2. Creation of job stories and user stories  
+3. Wireframing and iterative design  
+4. UX testing and refinement  
+5. Implementation of core functionality  
+
+This approach ensured that the final system aligns with user requirements while remaining achievable within the given constraints.
+
+---
