@@ -7,6 +7,17 @@ Initial wireframes were created based on the personas and user stories, followed
 
 The goal of the design process was to ensure that the interface is clear, simple, and aligned with user needs while remaining feasible to implement within the project timeframe.
 
+## Methodology
+
+UX was designed and implemented via the following process:
+- UX Specifications and features were derived from Persona's and User Stories
+- A V1 Wireframe is hand drawn by Aram
+- UX testing is done on the V1 Wireframe, with a participant simulating usage as if it was an app by "completing" tasks. 
+- Observations and Improvements are used to create V2 hand-drawn wireframe.
+- UX testing is done again on the V2 wireframes on a different participant, with only previous failed tests being retested.
+- The V2 wireframe is developed into a polished, digital Wireframe that is sent to Yiming for backend development and a basic HTML frontend template
+- Frontend is refined and finalized for mobile and desktop view by Aram. 
+
 ---
 
 ## Dashboard Design
