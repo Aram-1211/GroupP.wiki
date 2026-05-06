@@ -35,9 +35,9 @@ The implemented system focuses on core diet tracking functionality:
 
 ## Scope and Design Decisions
 
-Due to the project timeframe, the system prioritises a complete and functional core feature set over additional complexity.
+Due to the project timeframe and the limited size of our group, the system prioritises a complete and functional core feature set over additional complexity.
 
-Features such as recipe browsing and allergen filtering were explored during the design phase but were not included in the final implementation. This allowed the team to focus on delivering a stable and usable system that meets the primary objectives of the brief.
+Features such as recipe browsing, allergen/ingredient filtering and communication with health professionals were explored during the design phase but were not included in the final implementation. This allowed the team to focus on delivering a stable and usable system that meets the primary objectives of the brief.
 
 ---
 
