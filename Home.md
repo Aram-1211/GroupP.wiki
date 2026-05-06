@@ -43,10 +43,12 @@ Features such as recipe browsing, allergen/ingredient filtering and communicatio
 
 ## System Structure
 
+It was decided by consensus of the team that the project would be done in Python rather than Kotlin. 
+
 The system is implemented as a web application with:
 
-- A backend responsible for handling data storage and processing  
-- A frontend responsible for displaying information and allowing user interaction  
+- A backend (Python FastAPI) responsible for handling data storage and processing  
+- A frontend (HTML/CSS) responsible for displaying information and allowing user interaction, with both mobile and desktop view.  
 
 The design follows a mobile-first approach conceptually, with a simplified layout used in implementation to ensure reliability and ease of development.
 
