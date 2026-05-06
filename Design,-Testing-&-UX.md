@@ -16,7 +16,9 @@ UX was designed and implemented via the following process:
 - Observations and Improvements are used to create V2 hand-drawn wireframe.
 - UX testing is done again on the V2 wireframes on a different participant, with only previous failed tests being retested.
 - The V2 wireframe is developed into a polished, digital Wireframe that is sent to Yiming for backend development and a basic HTML frontend template
-- Frontend is refined and finalized for mobile and desktop view by Aram. 
+- Frontend is refined and finalized for mobile and desktop view by Aram.
+
+A mobile-first approach was decided as mobile-first applications tend to be more accessible across both platforms than the other way around. Hand-drawn wireframes are done in mobile view only while the final digital wireframe is adapted to desktop view.  
 
 ---
 
