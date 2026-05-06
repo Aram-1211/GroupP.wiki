@@ -80,13 +80,14 @@ Aram Ajib: Product Design & Documentation Lead
 - Implemented final HTML/CSS design of frontend for both desktop and mobile view 
 
 Yiming Xu: Technical Implementation Lead
-- Developed the backend system using Python (FastAPI)
+- Developed and designed the backend system using Python (FastAPI)
 - Implemented core functionality such as meal logging and data handling
-- Built API endpoints to support system features
+- Designed and implemented API endpoints to support core system functionality
 - Created basic HTML templates based on final digital wireframes
 - Responsible for testing protocols and ensuring documentation is legible to both team members. 
 - Supported integration between backend and frontend components. 
+- Handled database and system logic
 
-This seperation allowed both contributors to focus primarily on their strengths, ensuring that both the design/documentation aspects of the project and implementation of the project were completed effectively despite the reduced team size.
+This separation allowed both contributors to focus primarily on their strengths, ensuring that both the design/documentation aspects of the project and implementation of the project were completed effectively despite the reduced team size.
 
 This clear separation of responsibilities also reduced the need for constant coordination, allowing progress to be made efficiently with communication focused on key integration points. It was particularly effective given differences in communication styles and time zones, ensuring that more language-intensive tasks (such as documentation and design rationale) were handled clearly, while implementation could progress independently without unnecessary delays.
