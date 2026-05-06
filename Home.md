@@ -65,3 +65,28 @@ The development of this system followed a user-centred design process:
 This approach ensured that the final system aligns with user requirements while remaining achievable within the given constraints.
 
 ---
+
+## Team and Division of Work
+
+Due to unfortunate circumstances, only 2 out of the recommended 4-5 group participants have been available to work on the project. However this was mitigated by taking advantage of a clean and straightforward separation in roles:
+
+Aram Ajib: Product Design & Documentation Lead
+- Defined system scope and core features
+- Developed personas, job stories and user stories
+- Designed wireframes and carried out UX testing and iteration
+- Structured and maintained the GitHub Wiki Documentation
+- Defined feature requirements and ensured alignment with the marking criteria
+- Designed the frontend layout and overall user experience
+- Implemented final HTML/CSS design of frontend for both desktop and mobile view 
+
+Yiming Xu: Technical Implementation Lead
+- Developed the backend system using Python (FastAPI)
+- Implemented core functionality such as meal logging and data handling
+- Built API endpoints to support system features
+- Created basic HTML templates based on final digital wireframes
+- Responsible for testing protocols and ensuring documentation is legible to both team members. 
+- Supported integration between backend and frontend components. 
+
+This seperation allowed both contributors to focus primarily on their strengths, ensuring that both the design/documentation aspects of the project and implementation of the project were completed effectively despite the reduced team size.
+
+Crucially, this clear separation of responsibilities also reduced the need for constant coordination, allowing progress to be made efficiently with communication focused on key integration points. It was particularly effective given differences in communication styles, ensuring that more language-intensive tasks (such as documentation and design rationale) were handled clearly, while implementation could progress independently.
