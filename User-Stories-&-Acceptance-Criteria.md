@@ -77,7 +77,7 @@ As Michelle, I want to receive feedback on my daily intake, so that I can improv
 **Acceptance Criteria:**
 
 - Given I have logged meals, the system provides simple feedback  
-- Feedback clearly indicates whether intake is too high or too low  
+- Feedback clearly indicates whether intake is too high or too low with customized meal suggestions depending on the situation.   
 
 ---
 
@@ -117,12 +117,14 @@ Full prioritisation and implementation status can be seen below:
 | User Story | Priority | Reason for Priority | Final Status |
 |---|---|---|---|
 | Automatic Macro Calculation | High | Core functionality of the system and central to Johnny’s needs | Implemented |
-| Custom Meal Logging | High | Essential for fast and consistent daily tracking | Implemented |
+| Custom Meal Logging | High | Essential for fast and consistent daily tracking | Partially Implemented (see below) |
 | Target Setting | High | Required for users to compare intake against goals | Implemented |
 | Daily Summary | High | Key dashboard functionality used by multiple personas | Implemented |
 | Low Friction Logging | High | Important for usability and reducing friction for regular use | Implemented |
-| Feedback on Intake | Medium | Valuable for behaviour improvement but secondary to core tracking | Partially Implemented |
+| Feedback on Intake | Medium | Valuable for behaviour improvement but secondary to core tracking | Partially Implemented (see below) |
 | Accessible Interface | Medium | Important for usability and inclusivity, especially for Reginald | Implemented |
 | Simple Navigation | Medium | Required for a consistent and understandable user experience | Implemented |
 | Recipe Browsing | Low | Outside core MVP scope and deprioritised due to time constraints | Not Implemented |
-| Allergen Filtering | Low  | Explored during planning but deferred to prioritise core tracking features | Not Implemented |
+| Allergen Filtering | Low  | Idea suggested during planning but deferred to prioritise core tracking features | Not Implemented |
+
+Feedback was implemented but downsized to include pre-defined feedback based on if certain macronutrient targets were exceeded/being insufficiently met. Food suggestions are also less dynamic than originally intended, with the intention of using LLM API's to suggest bespoke food solutions, and were instead switched to simple pre-defined food suggestions based on the current macronutrient situation. This was done in order to keep the project scope narrow and avoid prioritizing complex technical features in favour of ensuring the core system and project requirements were being met. 
