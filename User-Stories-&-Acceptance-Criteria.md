@@ -124,5 +124,5 @@ Full prioritisation and implementation status can be seen below:
 | Feedback on Intake | Medium | Valuable for behaviour improvement but secondary to core tracking | Partially Implemented |
 | Accessible Interface | Medium | Important for usability and inclusivity, especially for Reginald | Implemented |
 | Simple Navigation | Medium | Required for a consistent and understandable user experience | Implemented |
-| Recipe Browsing | Low / Deferred | Outside core MVP scope and deprioritised due to time constraints | Not Implemented |
-| Allergen Filtering | Low / Deferred | Explored during planning but deferred to prioritise core tracking features | Not Implemented |
+| Recipe Browsing | Low / | Outside core MVP scope and deprioritised due to time constraints | Not Implemented |
+| Allergen Filtering | Low  | Explored during planning but deferred to prioritise core tracking features | Not Implemented |
