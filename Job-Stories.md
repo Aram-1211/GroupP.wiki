@@ -1,5 +1,3 @@
-# Job Stories
-
 ## Overview
 
 Job stories were used to describe user needs in specific situations.  
