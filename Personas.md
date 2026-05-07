@@ -4,7 +4,7 @@
 
 Personas were created to represent the key types of users that the system is designed for. They help guide design decisions and ensure that features are aligned with real user needs.
 
-# Persona Development
+## Persona Development
 The personas were developed during the early requirements gathering stage of the project. We analysed the project specification and discussed and researched the types of users who would most likely use a healthy eating and diet tracking app. We identified a few key groups, including those who are:
 - tracking calories and macronutrients (i.e. bodybuilders, especially for protein) 
 - committing to losing weight 
