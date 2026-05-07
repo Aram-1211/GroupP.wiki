@@ -79,7 +79,7 @@ Aram Ajib: Product Design & Documentation Lead
 - Structured and maintained the GitHub Wiki Documentation
 - Defined feature requirements and ensured alignment with the marking criteria
 - Designed the frontend layout and overall user experience
-- Implemented final HTML/CSS design of frontend for both desktop and mobile view 
+- Implemented final HTML/CSS design of frontend for both desktop and mobile view, with support from Generative AI 
 
 Yiming Xu: Technical Implementation Lead
 - Developed and designed the backend system using Python (FastAPI)
