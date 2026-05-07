@@ -21,11 +21,15 @@ Track calories and macronutrients accurately for bulking or cutting
 
 **Tech Literacy:** Very High  
 
-**Design Considerations:**  
+**Design Implications:**  
 - Needs fast, low-friction food logging  
 - Automatic macro and calorie calculations based on portion sizes  
 - Clear daily summaries and progress tracking
-- Create Meal presets with macros calculated in advance (Narrowed Scope)  
+- Create Meal preset's with macros calculated in advance (Narrowed Scope)
+- Mobile view for quick access from his phone
+
+**Impact on System:**
+Johnny became the main persona for the MVP because his needs aligned the most with the core functionality achievable as decided by the project scope. Features like automatic macro calculation and rapid meal logging were prioritised directly from Johnny. The Mobile-first philosophy of the UX was also largely influenced by Johnny to ensure he could quickly and efficiently access the app from anywhere.
 
 ---
 
@@ -49,6 +53,9 @@ Lose weight sustainably post-partum and better understand her diet
 - Minimal steps required to log food  
 - Helpful feedback on daily intake (over/under targets and food suggestions)  
 
+**Impact on System:**
+Michelle influenced the focus on simplifying the UI/UX as much as possible and including clear calorie summaries (especially macronutrient breakdown in terms of calorie contribution, shown in proportion to daily calories) rather than having abstract nutritional matrices
+
 ---
 
 ## Reginald – Longevity-Focused Senior
@@ -70,9 +77,12 @@ Maintain health and muscle for long-term wellbeing
 - Clear and uncluttered layout  
 - Simple navigation and minimal complexity  
 
+**Impact on System:**
+Reginald drove design choices focused on accessibility like larger text, simplified and clear navigation and also reducing clutter. 
+
 ---
 
-## Sasha – Allergy-Conscious Teen (Not Applicable, read more below)
+## Sasha – Allergy-Conscious Teen (No longer applicable, read more below in impact)
 
 **Age:** 17  
 
@@ -89,7 +99,7 @@ Maintain a healthy diet while avoiding allergens
 - Ingredient visibility  
 - Filtering based on allergens  
 
-**Note:**  
+**Impact on System:**  
 This persona informed early design exploration (e.g. recipe filtering). However, these features were not included in the final implementation due to time and team constraints, allowing the project to focus on core diet tracking functionality and a complete, documented system.
 
 ---
