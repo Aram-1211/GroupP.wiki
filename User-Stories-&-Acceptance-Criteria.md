@@ -109,4 +109,20 @@ As Reginald, I want to navigate the system easily, so that I can access features
 
 User stories related to recipe browsing and allergen filtering (linked to Sasha) were considered during the design phase but were not included in the final implementation. This allowed the project to prioritise core functionality and ensure a complete, working system within the available timeframe.
 
+Full prioritisation and implementation status can be seen below:
+
 ---
+
+## Feature Prioritisation and Implementation:
+| User Story | Priority | Reason for Priority | Final Status |
+|---|---|---|---|
+| Automatic Macro Calculation | High | Core functionality of the system and central to Johnny’s needs | Implemented |
+| Custom Meal Logging | High | Essential for fast and consistent daily tracking | Implemented |
+| Target Setting | High | Required for users to compare intake against goals | Implemented |
+| Daily Summary | High | Key dashboard functionality used by multiple personas | Implemented |
+| Low Friction Logging | High | Important for usability and reducing friction for regular use | Implemented |
+| Feedback on Intake | Medium | Valuable for behaviour improvement but secondary to core tracking | Partially Implemented |
+| Accessible Interface | Medium | Important for usability and inclusivity, especially for Reginald | Implemented |
+| Simple Navigation | Medium | Required for a consistent and understandable user experience | Implemented |
+| Recipe Browsing | Low / Deferred | Outside core MVP scope and deprioritised due to time constraints | Not Implemented |
+| Allergen Filtering | Low / Deferred | Explored during planning but deferred to prioritise core tracking features | Not Implemented |
