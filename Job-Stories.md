@@ -34,7 +34,7 @@ Johnny's job stories prioritised easy and quick meal logging and automatic macro
 
 - When I use the system, I want clear feedback about my diet, so that I can make better decisions without needing deep nutritional knowledge.
 
-** Impact on System:**
+**Impact on System:**
 Michelle's job stories directly influenced the simplification of calorie summaries and dietary warnings/feedback. 
 
 ---
