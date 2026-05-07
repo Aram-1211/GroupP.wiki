@@ -7,6 +7,8 @@ They focus on the context in which a user interacts with the system, their motiv
 
 These were derived from the personas and guided the creation of user stories and system features.
 
+
+
 ---
 
 ## Johnny – Gym-Focused Student
@@ -19,6 +21,9 @@ These were derived from the personas and guided the creation of user stories and
 
 - When I start a new day, I want my tracking to reset, so I can accurately monitor each day independently.
 
+**Impact on System:**
+Johnny's job stories prioritised easy and quick meal logging and automatic macro calculation.
+
 ---
 
 ## Michelle – Busy Professional
@@ -28,6 +33,9 @@ These were derived from the personas and guided the creation of user stories and
 - When I check my daily intake, I want to understand whether I have eaten too much or too little, so that I can adjust my behaviour.
 
 - When I use the system, I want clear feedback about my diet, so that I can make better decisions without needing deep nutritional knowledge.
+
+** Impact on System:**
+Michelle's job stories directly influenced the simplification of calorie summaries and dietary warnings/feedback. 
 
 ---
 
@@ -39,13 +47,16 @@ These were derived from the personas and guided the creation of user stories and
 
 - When I view my daily intake, I want clear summaries rather than complex data, so that I can quickly understand my diet.
 
+**Impact on System:**
+Reginald's job stories encouraged a more accessible user experience and less cluttered layouts. 
+
 ---
 
 ## Sasha – Allergy-Conscious Teen (Secondary Persona)
 
 - When I look for food options, I want to avoid ingredients I am allergic to, so that I can safely follow a healthy diet.
 
-**Note:**  
-Job stories related to recipe filtering and allergen handling were explored during early design stages but were not implemented in the final system due to time constraints. The project instead focuses on core diet tracking functionality.
+**Impact on System:**  
+Sasha's job stories related to recipe filtering and allergen handling were explored during early design stages but were not implemented in the final system because of time and team constraints. The project instead focuses on the core diet tracking functionality embodied by the other personas and their related job stories.
 
 ---
