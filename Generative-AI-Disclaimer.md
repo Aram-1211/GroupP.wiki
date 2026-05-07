@@ -16,7 +16,7 @@ Generative AI was used for the following purposes:
 - **Persona Refinement:**  
   Minor assistance in improving clarity and wording of personas to ensure they were well-structured and clearly communicated.
 
-- ** Wiki Structure and Formatting:**
+- **Wiki Structure and Formatting:**
   Gen-AI was used to assist in the formatting and presentation of the wiki using raw data in the original documentation file. 
 
 ---
