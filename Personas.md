@@ -9,44 +9,45 @@ Personas were created to represent the key types of users that the system is des
 ## Johnny – Gym-Focused Student
 
 **Age:** 20  
-**Situation:** University student who trains 4–5 times a week  
+**Situation:** University student who trains 4–5 times a week   
 
 **Goal:**  
 Track calories and macronutrients accurately for bulking or cutting  
 
 **Frustrations:**  
 - Manually calculating macros from food labels  
-- Switching between multiple apps and tools  
+- Switching between apps, calculators, notes, etc 
 - Difficulty keeping a consistent daily log  
 
-**Tech Literacy:** High  
+**Tech Literacy:** Very High  
 
-**Design Implications:**  
-- Fast and low-friction food logging  
-- Automatic macro and calorie calculations  
-- Clear daily summaries and progress tracking  
+**Design Considerations:**  
+- Needs fast, low-friction food logging  
+- Automatic macro and calorie calculations based on portion sizes  
+- Clear daily summaries and progress tracking
+- Create Meal presets with macros calculated in advance (Narrowed Scope)  
 
 ---
 
 ## Michelle – Busy Professional
 
 **Age:** 45  
-**Situation:** White-collar worker and parent with limited free time  
+**Situation:** White-collar worker and mother with limited free time  
 
 **Goal:**  
-Lose weight sustainably and better understand her diet  
+Lose weight sustainably post-partum and better understand her diet  
 
 **Frustrations:**  
-- Believes she eats healthy but struggles with portion sizes  
-- Lacks understanding of calorie balance  
-- Does not have time to manage complex apps  
+- Thinks she eats healthy but struggles with portion sizes  
+- Doesn't understand macro balance and calories in/out.  
+- Does not have time to spend manually optimizing her diet 
 
 **Tech Literacy:** Medium  
 
 **Design Implications:**  
 - Simple and clear nutritional breakdown  
 - Minimal steps required to log food  
-- Helpful feedback on daily intake (e.g. over/under targets)  
+- Helpful feedback on daily intake (over/under targets and food suggestions)  
 
 ---
 
@@ -71,7 +72,7 @@ Maintain health and muscle for long-term wellbeing
 
 ---
 
-## Sasha – Allergy-Conscious Teen (Secondary Persona)
+## Sasha – Allergy-Conscious Teen (Not Applicable, read more below)
 
 **Age:** 17  
 
@@ -89,6 +90,6 @@ Maintain a healthy diet while avoiding allergens
 - Filtering based on allergens  
 
 **Note:**  
-This persona informed early design exploration (e.g. recipe filtering). However, these features were not included in the final implementation due to time constraints, allowing the project to focus on core diet tracking functionality.
+This persona informed early design exploration (e.g. recipe filtering). However, these features were not included in the final implementation due to time and team constraints, allowing the project to focus on core diet tracking functionality and a complete, documented system.
 
 ---
