@@ -1,4 +1,20 @@
 # Aram's Notes
+- Meeting 27/2: After around a week of contacting the members of my group, only one of them ended up responding after a couple of days, Yiming Xu. I initially wanted to do the supermarket project, but we decided against it since it would be too complicated and extended features were unclear, which we considered risky because of the uncertain state of our group. I'll keep trying to contact the other group members and I'll also inform Amy and our product owner. Yiming suggested the Good Food and Healthy Eating project instead, and although I was hesitant because the Supermarket project was directly relevant to my personal goals (i.e. summer project), I decided to agree since his reasoning based on our situation made sense.
+
+- Meeting 13/3: I met with Yiming again. We decided that enough was enough and we wouldn't wait for MIA group members to respond and that we would make final decisions. We agreed to work in Python instead of Kotlin, as we were both comfortable here for web development. We also cleanly divided roles, with Yiming being the lead of backend implementation while I would focus on the product experience, frontend and documentation. 
+
+- Meeting 24/4: Yiming and I met up again after a while online. Unfortunately progress was slow here due to uncertainty of the project scope, as member Hannah Yang had emailed me explaining that she had serious personal circumstances to deal with and that she was ready to help. Although I normally would've told her it was too late, I gave her a chance based on her personal circumstances and invited her to follow up via teams, to which she did not respond. Yiming and I decided that no matter what happens we would work within the scope we had decided and would proceed further.
+
+- Meeting 1/5: Yiming and I met the weekend before the project. I had done most of the documentation / UX planning offline on word while Yiming had done his backend work on a harddrive. Although communication was partially limited in the past few weeks, we had both made significant progress, which is a testament to our excellent division of work and clarity from the beginning, minus uncertainty of other members. We created the github repository and transferred our work to it. I gave Yiming a clear explanation of the final wireframes and which backend features to implement over the weekend, while I got to work on the frontend.
+
+- Meeting 5/5: Yiming and I met after the weekend. We had both made significant progress, and continued to do so, agreeing on daily meetups until the deadline
+
+- Meeting 6/5: Same as yesterday, I was satisfied with Yiming's work on the backend and now take responsibility for the rest of the project based on my part. 
+
+- Meeting 7/5: Yiming and I briefly met to identify some issues I came across in the backend, and he agreed to work on it before the deadline day
+
+- Meeting 8/5: Unfortunately there was a miscommunication here, and Yiming had implemented a feature I already implemented the night before. However, on the bright side, his implementation was slightly better than mine in some ways, so I decided to use the code he had created in his branch to modify my own code so it had the best of both my implementation and his implementation. We had our final talks and clarifications and are now ready to submit. 
+
 
 ---
 
