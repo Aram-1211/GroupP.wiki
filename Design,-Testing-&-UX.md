@@ -11,7 +11,7 @@ The goal of the design process was to ensure that the interface is clear, simple
 
 UX was designed and implemented via the following process:
 - UX Specifications and features were derived from Persona's and User Stories
-- A V1 Wireframe is hand drawn by Aram
+- A V1 Wireframe, unannotated wireframe is hand drawn by Aram
 - UX testing is done on the V1 Wireframe, with a participant simulating usage as if it was an app by "completing" tasks. 
 - Observations and Improvements are used to create V2 hand-drawn wireframe.
 - UX testing is done again on the V2 wireframes on a different participant, with only previous failed tests being retested.
@@ -20,13 +20,22 @@ UX was designed and implemented via the following process:
 
 A mobile-first approach was decided as mobile-first applications tend to be more accessible across both platforms than the other way around. Hand-drawn wireframes are done in mobile view only while the final digital wireframe is adapted to desktop view.  
 
+
+Hand-drawn wirerfames were used during the early design stages because they allowed for rapid iteration and modification before implementation. Annotations were excluded to support an authentic simulation of UX testing process by participants. This made it easier to iterate quickly and efficiently before the final digital wireframe is created.
+
 ---
 
 ## Dashboard Design
 
 ### Initial Wireframe (v1)
 
-[Insert image of hand-drawn dashboard wireframe]
+### Daily View
+
+<img width="458" height="744" alt="dashboard v1" src="https://github.com/user-attachments/assets/4107338b-ffb4-4cc0-aadf-b2768a5be7f1" />
+
+### Weekly View
+
+<img width="368" height="580" alt="Weekly v1" src="https://github.com/user-attachments/assets/38562dfb-cbd8-40ee-8527-bbc0bcdac5ad" />
 
 The initial dashboard was designed to display:
 
@@ -69,10 +78,17 @@ Based on the UX testing results, the following changes were made:
 - Navigation made more obvious  
 
 ---
+### Second Wireframes (Dashboard V2)
+
+## Daily View
+
+<img width="3024" height="4032" alt="dashboard v2" src="https://github.com/user-attachments/assets/619ab26a-e176-48fe-a5c9-d7c03ea204bc" />
+
+- Note: Weekly View was not updated as the only refinement was to do with colour, and the drawn wireframes are monochromatic. This was instead explained to the participant so they were aware its meant to be color coded)
 
 ### UX Testing (Test 2 – Refinement)
 
-A second round of testing focused on previously identified issues.
+A second round of testing focused on previously identified issues with a different participant, a high school student in his final year.
 
 **Tasks:**
 - Identify macro summary  
@@ -91,42 +107,10 @@ The key usability issues from the initial design were resolved. The interface wa
 
 ### Final Dashboard Wireframe (v3 – Digital)
 
-[Insert Paint.NET dashboard wireframe]
+<img width="313" height="390" alt="Week Wireframe" src="https://github.com/user-attachments/assets/3e5d6b52-608c-4ea1-8b85-f52cba1fcef4" />
+
 
 This version represents the final design used for implementation.
-
----
-
-## Add Meal Screen
-
-[Insert image of Add Meal wireframe]
-
-The Add Meal screen was designed with simplicity in mind:
-
-- Minimal required inputs (e.g. name, calories)  
-- Clear submission button  
-- Fast and low-friction interaction  
-
-This directly supports:
-- Johnny (frequent logging)  
-- Michelle (time constraints)
-
----
-
-## Target Setting Screen
-
-[Insert image of Target screen wireframe]
-
-This screen allows users to:
-
-- Set or update daily calorie targets  
-- View targets alongside their intake  
-
-The design ensures:
-
-- Clear input fields  
-- Simple layout  
-- Immediate understanding of purpose  
 
 ---
 
