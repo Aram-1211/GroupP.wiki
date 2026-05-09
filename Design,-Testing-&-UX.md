@@ -82,7 +82,7 @@ Based on the UX testing results, the following changes were made:
 
 ## Daily View
 
-<img width="3024" height="4032" alt="dashboard v2" src="https://github.com/user-attachments/assets/619ab26a-e176-48fe-a5c9-d7c03ea204bc" />
+<img width="348" height="368" alt="dashboard v2" src="https://github.com/user-attachments/assets/619ab26a-e176-48fe-a5c9-d7c03ea204bc" />
 
 - Note: Weekly View was not updated as the only refinement was to do with colour, and the drawn wireframes are monochromatic. This was instead explained to the participant so they were aware its meant to be color coded)
 
